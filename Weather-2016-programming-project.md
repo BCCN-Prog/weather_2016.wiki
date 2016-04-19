@@ -2,7 +2,17 @@
 Useful link: [Top 10 weather APIs](http://www.programmableweb.com/news/top-10-weather-apis/analysis/2014/11/13)
 
 # Data sources
-
+### Potential weather web sites (and their data source if known)
+* openweathermap.org + API
+* wetter.com (ecmwf)
+* timeanddate.com/weather (customweather)
+* wetter.de (meteogroup)
+* wetter24.de (meteogroup)
+* wetter.info (meteogroup + DWD)
+* wunderground + API
+* accuweather
+* weather.com
+* yahoo weather + API
 
 # Data representation
 
