@@ -14,6 +14,16 @@ Useful link: [Top 10 weather APIs](http://www.programmableweb.com/news/top-10-we
 * weather.com
 * yahoo weather + API
 
+### variables of interest
+* air temperature
+* precipitation
+* humidity
+* air pressure (?)
+* wind speed
+* wind direction
+* hours of sunshine
+* cloud cover
+
 # Data representation
 
 
