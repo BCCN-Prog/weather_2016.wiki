@@ -20,3 +20,7 @@ Useful link: [Top 10 weather APIs](http://www.programmableweb.com/news/top-10-we
 
 [OpenStreetMaps web map API](http://wiki.openstreetmap.org/wiki/Develop/Frameworks#Webmaps)
 
+[HERE maps API](https://developer.here.com/)
+
+[HERE Data Lens map visualization toolkit](https://datalens.here.com/)
+
