@@ -15,6 +15,7 @@ Useful link: [Top 10 weather APIs](http://www.programmableweb.com/news/top-10-we
 * yahoo weather + API
 
 ### variables of interest
+
 * air temperature
 * precipitation
 * humidity
@@ -44,3 +45,4 @@ Useful link: [Top 10 weather APIs](http://www.programmableweb.com/news/top-10-we
 
 [HERE Data Lens map visualization toolkit](https://datalens.here.com/)
 
+### Protocols: For each session can be found [here] (https://github.com/BCCN-Prog/weather_2016/wiki/Protocols)
