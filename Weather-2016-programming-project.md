@@ -3,13 +3,13 @@ Useful link: [Top 10 weather APIs](http://www.programmableweb.com/news/top-10-we
 
 # Data sources
 ### Potential weather web sites (and their data source if known)
-* openweathermap.org + API
-* wetter.com (ecmwf)
-* timeanddate.com/weather (customweather)
-* wetter.de (meteogroup)
-* wetter24.de (meteogroup)
+* openweathermap.org + API - [Claus]
+* wetter.com (ecmwf) - [Jan]
+* timeanddate.com/weather (customweather) - [Alicja]
+* wetter.de (meteogroup) - [GREG]
+* wetter24.de (meteogroup) - 
 * wetter.info (meteogroup + DWD)
-* wunderground + API
+* wunderground + API - [Ines]
 * accuweather
 * weather.com
 * yahoo weather + API
