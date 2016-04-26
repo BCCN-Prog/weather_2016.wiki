@@ -6,7 +6,7 @@ Useful link: [Top 10 weather APIs](http://www.programmableweb.com/news/top-10-we
 * openweathermap.org + API - [Claus]
 * wetter.com (ecmwf) - [Jan]
 * timeanddate.com/weather (customweather) - [Alicja]
-* wetter.de (meteogroup) - [GREG]
+* wetter.de (meteogroup) - [Greg]
 * wetter24.de (meteogroup) - 
 * wetter.info (meteogroup + DWD)
 * wunderground + API - [Ines]
