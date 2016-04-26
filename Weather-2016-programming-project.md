@@ -10,7 +10,7 @@ Useful link: [Top 10 weather APIs](http://www.programmableweb.com/news/top-10-we
 * wetter24.de (meteogroup) - 
 * wetter.info (meteogroup + DWD)
 * wunderground + API - [Ines]
-* accuweather
+* accuweather [Denis]
 * weather.com
 * yahoo weather + API
 
