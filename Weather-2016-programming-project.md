@@ -11,7 +11,7 @@ Useful link: [Top 10 weather APIs](http://www.programmableweb.com/news/top-10-we
 * wetter.info (meteogroup + DWD)
 * wunderground + API - [Ines]
 * accuweather [Denis]
-* weather.com
+* weather.com [Claudia]
 * yahoo weather + API
 
 ### variables of interest
