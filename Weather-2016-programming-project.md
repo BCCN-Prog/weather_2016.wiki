@@ -45,4 +45,4 @@ Useful link: [Top 10 weather APIs](http://www.programmableweb.com/news/top-10-we
 
 [HERE Data Lens map visualization toolkit](https://datalens.here.com/)
 
-### Protocols: For each session can be found [here] (https://github.com/BCCN-Prog/weather_2016/wiki/Protocols)
+### Protocols: For each session can be found [here] (https://github.com/BCCN-Prog/weather_2016/tree/master/protocols) (now in codebase)
