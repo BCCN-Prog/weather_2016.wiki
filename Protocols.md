@@ -1,1 +1,0 @@
-Summaries, protocols, photos of the whiteboard and other stuff
