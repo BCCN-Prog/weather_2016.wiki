@@ -1,0 +1,1 @@
+Wetter.de: for 15 day forecast, the percent chance of rain is given 4 times a day.  The max of these values is taken for that day.
