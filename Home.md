@@ -5,6 +5,8 @@ Welcome to the weather_2016 wiki!
 
 [Protocols](https://github.com/BCCN-Prog/weather_2016/tree/master/protocols) (in codebase)
 
+[Milestones](https://github.com/BCCN-Prog/weather_2016/milestones)
+
 ## Development
 
 [Test driven development](https://en.wikipedia.org/wiki/Test-driven_development): You should all be programming using this style by now. We needed to work fast to get the scraping working, but now you should revert to writing test cases before writing the actual code. It will work out faster in the long run.
