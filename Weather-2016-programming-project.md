@@ -3,6 +3,7 @@ Useful link: [Top 10 weather APIs](http://www.programmableweb.com/news/top-10-we
 
 # Data sources
 ### Potential weather web sites (and their data source if known)
+Which of the following are now working on the server?
 * openweathermap.org + API - [Claus]
 * wetter.com (ecmwf) - [Jan]
 * timeanddate.com/weather (customweather) - [Alicja]
