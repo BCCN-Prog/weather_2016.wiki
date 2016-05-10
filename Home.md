@@ -5,7 +5,7 @@ Welcome to the weather_2016 wiki!
 
 [Protocols](https://github.com/BCCN-Prog/weather_2016/tree/master/protocols) (in codebase)
 
-[Milestones](https://github.com/BCCN-Prog/weather_2016/milestones)
+[Development milestones](https://github.com/BCCN-Prog/weather_2016/milestones)
 
 ## Development
 
