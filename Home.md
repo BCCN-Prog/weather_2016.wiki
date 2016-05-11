@@ -7,6 +7,8 @@ Welcome to the weather_2016 wiki!
 
 [Development milestones](https://github.com/BCCN-Prog/weather_2016/milestones)
 
+**Advanced:** I wonder if we could use the Wit.ai API to process requests so that we can interpret natural language queries for our engine.... ? [Article](http://nordicapis.com/building-an-intelligent-bot-using-the-slack-api/) (_Not to be attempted until we already have a functioning MVP_)
+
 ## Development
 
 [Test driven development](https://en.wikipedia.org/wiki/Test-driven_development): You should all be programming using this style by now. We needed to work fast to get the scraping working, but now you should revert to writing test cases before writing the actual code. It will work out faster in the long run.
