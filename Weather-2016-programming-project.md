@@ -74,6 +74,8 @@ Things to figure out:
 * Shall we also use double digits for the daily keys?
 * Which void data type?
 * Shall we aim for including day/hour 0?
+* What does the hourly index say? Does 2 mean 2 o'clock or in two hours? Elsewise we would need to document when exactly the data has been scraped
+
 
 
 
