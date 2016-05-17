@@ -25,6 +25,8 @@ Which of the following are now working on the server?
 * hours of sunshine
 * cloud cover
 
+# Data representation
+
 Structure of the json file:  
 {'site' : (String) e.g. 'Wetter.de'  
  'city' : (String)  
@@ -71,9 +73,9 @@ Day 0 = Same day
 Things to figure out:
 * Shall we also use double digits for the daily keys?
 * Which void data type?
-* Shall we aim for including
+* Shall we aim for including day/hour 0?
 
-# Data representation
+
 
 
 # Query interface
