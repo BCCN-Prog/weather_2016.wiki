@@ -15,6 +15,8 @@ Which of the following are now working on the server?
 * weather.com [Claudia]
 * yahoo weather + API
 
+FYI: Weather.com and Wunderground need to be accessed via their APIs. We did not succeed in scraping them. They do however share the same parent company and now use a single API scheme for data access (despite having different data).
+
 ### variables of interest
 * air temperature
 * precipitation
