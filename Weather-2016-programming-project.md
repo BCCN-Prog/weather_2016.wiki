@@ -24,15 +24,16 @@ Which of the following are now working on the server?
 * wind direction
 * hours of sunshine
 * cloud cover
-Structure of the json file:
-{'site' : <String> e.g. 'Wetter.de'
- 'city' : <String>
- 'date' : <String>
- 'hourly': {'00' (<String>) : { *see 'hourly' below }
-            '01' (<String>) : { ... }
-            ...
-            '24' (<String>) : { ... }
- 'daily': {'0' (<String>) : { *see 'daily' below }
+
+Structure of the json file:  
+{'site' : <String> e.g. 'Wetter.de'  
+ 'city' : <String>  
+ 'date' : <String>  
+ 'hourly': {'00' (<String>) : { *see 'hourly' below }  
+            '01' (<String>) : { ... }  
+            ...  
+            '24' (<String>) : { ... }  
+ 'daily': {'0' (<String>) : { *see 'daily' below }  
         : {'1' (<String>): {...}
            ...
         : {'10' (<String>): {...}    
