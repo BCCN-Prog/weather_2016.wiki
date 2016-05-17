@@ -41,19 +41,19 @@ Structure of the json file:
         : {'10' (<String>): {...}    
 }  
   
-for each day:  
-'daily' {'0' : {  
+for each hour:  
+'hourly' {'00' : {  
 'temp' : Celsius  
 'humidity' : %  
 'pressure' : hPa  
-'wind speed': m/s  
+'wind_speed': m/s  
 'rain_amt': mm = liter/m²  
 'rain_chance': %  
-'cloud cover': %  
+'cloud_cover': %  
 }  
   
-for each hour:  
-'hourly': {'00': {    
+for each day:  
+'daily': {'0': {    
 'high': Celsius   
 'low': Celsius  
 'rain_chance': %  
