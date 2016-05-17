@@ -16,7 +16,6 @@ Which of the following are now working on the server?
 * yahoo weather + API
 
 ### variables of interest
-
 * air temperature
 * precipitation
 * humidity
@@ -25,6 +24,53 @@ Which of the following are now working on the server?
 * wind direction
 * hours of sunshine
 * cloud cover
+Structure of the json file:
+{'site' : <String> e.g. 'Wetter.de'
+ 'city' : <String>
+ 'date' : <String>
+ 'hourly': {'00' (<String>) : { *see 'hourly' below }
+            '01' (<String>) : { ... }
+            ...
+            '24' (<String>) : { ... }
+ 'daily': {'0' (<String>) : { *see 'daily' below }
+        : {'1' (<String>): {...}
+           ...
+        : {'10' (<String>): {...}    
+}
+
+for each day:
+'daily' {'0' : {
+'temp' : Celsius
+'humidity' : %
+'pressure' : hPa
+'wind speed': m/s
+'rain_amt': mm = liter/m²
+'rain_chance': %
+'cloud cover': %
+}
+
+for each hour:
+'hourly': {'00': {
+'high'
+'low'
+'rain_chance': %
+'rain_amt': mm = liter/m²
+'pressure': hPa (ave)
+'cloud_cover': % (ave)
+}
+
+Datatypes:
+* float for all numbers
+* string for texts and all keys (also number keys)
+* NaN or none for void values (has to be figured out still)
+For forecasts:
+Day 1 = 1 day in the future
+Day 0 = Same day
+
+Things to figure out:
+* Shall we also use double digits for the daily keys?
+* Which void data type?
+* Shall we aim for including
 
 # Data representation
 
