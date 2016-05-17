@@ -66,8 +66,8 @@ Datatypes:
 * float for all numbers
 * string for texts and all keys (also number keys)
 * NaN or none for void values (has to be figured out still)
-For forecasts:
-Day 1 = 1 day in the future
+* For forecasts:   
+Day 1 = 1 day in the future  
 Day 0 = Same day
 
 Things to figure out:
