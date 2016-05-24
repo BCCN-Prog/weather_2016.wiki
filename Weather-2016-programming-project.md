@@ -2,7 +2,22 @@
 Useful link: [Top 10 weather APIs](http://www.programmableweb.com/news/top-10-weather-apis/analysis/2014/11/13)
 
 # Data sources
+cities_table = {"berlin": 1, "hamburg": 2, "muenchen": 3,
+"koeln": 4, "frankfurt": 5, "stuttgart": 6,
+"bremen" :7, "leipzig": 8, "hannover": 9,
+"nuernberg": 10, "dortmund": 11, "dresden": 12,
+"kassel": 13, "kiel": 14, "bielefeld": 15,
+"saarbruecken": 16, "rostock": 17, "freiburg": 18,
+"magdeburg": 19, "erfurt": 20}
+
+provider_list = {'timeanddate_com': 1,
+'wetter_com': 2,
+'owm': 3,
+'wetter_de':4,
+'accuweather':5}
+
 ### Potential weather web sites (and their data source if known)
+
 Which of the following are now working on the server?
 * openweathermap.org + API - [Claus]
 * wetter.com (ecmwf) - [Jan]
