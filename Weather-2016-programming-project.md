@@ -10,11 +10,13 @@ cities_table = {"berlin": 1, "hamburg": 2, "muenchen": 3,
 "saarbruecken": 16, "rostock": 17, "freiburg": 18,
 "magdeburg": 19, "erfurt": 20}
 
-provider_list = {'timeanddate_com': 0,
+provider_list = {
+'timeanddate_com': 0,
 'wetter_com': 1,
 'owm': 2,
 'wetter_de':3,
-'accuweather':4}
+'accuweather':4
+'historical':5}
 
 ### Potential weather web sites (and their data source if known)
 
