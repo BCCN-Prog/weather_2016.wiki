@@ -84,7 +84,7 @@ for each day:
 Datatypes:
 * float for all numbers
 * string for texts and all keys (also number keys)
-* date format: YYYYMMDD
+* date format: 'YYYYMMDD'
 * NaN or none for void values (has to be figured out still)
 * For forecasts:   
 Day 1 = 1 day in the future  
