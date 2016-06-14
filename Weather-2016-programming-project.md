@@ -51,7 +51,7 @@ Structure of the dictionary:
 {'site' : (String) e.g. 'Wetter.de'  
  'city' : (String)  
  'date' : int  
- 'prediction_time' int
+ 'prediction_time': int
  'hourly': {'00' (String) : { *see 'hourly' below }  
             '01' (String) : { ... }  
             ...  
