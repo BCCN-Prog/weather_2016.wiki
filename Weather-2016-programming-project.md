@@ -47,10 +47,11 @@ FYI: Weather.com and Wunderground need to be accessed via their APIs. We did not
 
 # Data representation
 
-Structure of the json file:  
+Structure of the dictionary:  
 {'site' : (String) e.g. 'Wetter.de'  
  'city' : (String)  
  'date' : (String)  
+ 'prediction_time' (String)
  'hourly': {'00' (String) : { *see 'hourly' below }  
             '01' (String) : { ... }  
             ...  
@@ -86,16 +87,17 @@ Datatypes:
 * float for all numbers
 * string for texts and all keys (also number keys)
 * date format: 'YYYYMMDD'
+* prediction_time format: 'YYYYMMDDHHMM'
 * NaN or none for void values (has to be figured out still)
 * For forecasts:   
 Day 1 = 1 day in the future  
 Day 0 = Same day
+* Void or no data: None
+* Hourly index denotes hour of the day, e.g. 19 for 7pm
 
 Things to figure out:
 * Shall we also use double digits for the daily keys?
-* Which void data type?
 * Shall we aim for including day/hour 0?
-* What does the hourly index say? Does 2 mean 2 o'clock or in two hours? Elsewise we would need to document when exactly the data has been scraped
 
 
 
