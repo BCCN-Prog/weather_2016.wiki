@@ -50,8 +50,8 @@ FYI: Weather.com and Wunderground need to be accessed via their APIs. We did not
 Structure of the dictionary:  
 {'site' : (String) e.g. 'Wetter.de'  
  'city' : (String)  
- 'date' : (String)  
- 'prediction_time' (String)
+ 'date' : int  
+ 'prediction_time' int
  'hourly': {'00' (String) : { *see 'hourly' below }  
             '01' (String) : { ... }  
             ...  
@@ -85,6 +85,7 @@ for each day:
   
 Datatypes:
 * float for all numbers
+* int for time and date on the highest dict level
 * string for texts and all keys (also number keys)
 * date format: 'YYYYMMDD'
 * prediction_time format: 'YYYYMMDDHHMM'
