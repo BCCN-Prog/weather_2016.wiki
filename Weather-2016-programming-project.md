@@ -14,9 +14,10 @@ provider_list = {
 'timeanddate_com': 0,
 'wetter_com': 1,
 'owm': 2,
-'wetter_de':3,
-'accuweather':4
-'historical':5}
+'wetter_de': 3,
+'accuweather': 4,
+'wunderground': 5,
+'historical': 6}
 
 ### Potential weather web sites (and their data source if known)
 
