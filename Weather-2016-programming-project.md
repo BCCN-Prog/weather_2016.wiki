@@ -52,10 +52,12 @@ Structure of the dictionary:
  'city' : (String)  
  'date' : int  
  'prediction_time': int
+
  'hourly': {'00' (String) : { *see 'hourly' below }  
             '01' (String) : { ... }  
             ...  
             '24' (String) : { ... }  
+
  'daily': {'0' (String) : { *see 'daily' below }   
         : {'1' (String): {...}  
            ...  
