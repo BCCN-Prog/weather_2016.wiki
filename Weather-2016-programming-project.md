@@ -25,12 +25,12 @@ Which of the following are now working on the server?
 * wetter.com (ecmwf) - [Jan]
 * timeanddate.com/weather (customweather) - [Alicja]
 * wetter.de (meteogroup) - [Greg]
-* wetter24.de (meteogroup) - 
-* wetter.info (meteogroup + DWD)
 * wunderground + API - [Ines]
 * accuweather [Denis]
-* weather.com [Claudia]
-* yahoo weather + API
+* weather.com [Claudia] - abandoned
+* yahoo weather + API - abandoned
+* wetter24.de (meteogroup) - abandoned
+* wetter.info (meteogroup + DWD) - abandoned
 
 FYI: Weather.com and Wunderground need to be accessed via their APIs. We did not succeed in scraping them. They do however share the same parent company and now use a single API scheme for data access (despite having different data).
 
