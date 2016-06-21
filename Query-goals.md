@@ -12,12 +12,17 @@ Please add your ideas and wishes for what questions our weather Oracle should be
 *Bundles of queries, only few open parameters that can take a while to process, output will be in a PDF file*
 * Show the evolution of the monthly/yearly mean for one weather station for a time interval as big as possible, is there a statistically relevant increase?
 * Given a certain time interval/number of time points e.g. the weekend: How much was which weather provider off? 
-E.g. plot the mean error on the y axis and the time distance of  on the x axis
+E.g. plot the mean error on the y axis and the time distance on the x axis
+
 
 
 
 ### Application to more complex questions:
 *Use our query engine to investigate in something, e.g. comparison with health data, reality-check of weather sayings,...*
+* From our data, can we prove climate change and if yes, how much in which location?
+* Summarizing and weighting the prediction quality for one day and one provider: Are there patterns? (e.g. weekend?)
+* Find more or less funny correlations (health data, unemployment data, ice cream sales, ...)
+
 
 
 ### Names:
