@@ -2,12 +2,18 @@ Please add your ideas and wishes for what questions our weather Oracle should be
 
 ### Instant:
 *Simple queries that can be answered in real time, maybe accessible from the GUI*
- * What is the weather like {today, tomorrow, on the weekend}? ( for a given location ) 
- * What is the weather like {today, tomorrow, on the weekend}? ( for Germany --> heat map )
-
+ * What is the weather like {today, tomorrow, on the weekend}? ( for a given location) --> all parameters 
+ * What is the weather like {today, tomorrow, on the weekend}? ( for Germany --> heat map) --> one parameter(?)
+ * Define a parameter and a date and see a heatmap of Germany with the values of this parameter visualized (i.e. historical)
+ * Prediction data: given a parameter, a data source(website), and a date in the future, visualize this over Germany --> daily, will use the nearest possible forecast
+ * Hourly: given a location, and a data source, show the predicted weather forecast for the available future (graphs with values parameter over time
 
 ### PDF Reports:
 *Bundles of queries, only few open parameters that can take a while to process, output will be in a PDF file*
+* Show the evolution of the monthly/yearly mean for one weather station for a time interval as big as possible, is there a statistically relevant increase?
+* Given a certain time interval/number of time points e.g. the weekend: How much was which weather provider off? 
+E.g. plot the mean error on the y axis and the time distance of  on the x axis
+
 
 
 ### Application to more complex questions:
