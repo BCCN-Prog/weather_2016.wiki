@@ -2,7 +2,8 @@ Please add your ideas and wishes for what questions our weather Oracle should be
 
 ### Instant:
 *Simple queries that can be answered in real time, maybe accessible from the GUI*
-
+ * What is the weather like {today, tomorrow, on the weekend}? ( for a given location ) 
+ * What is the weather like {today, tomorrow, on the weekend}? ( for Germany --> heat map )
 
 
 ### PDF Reports:
