@@ -15,14 +15,12 @@ Please add your ideas and wishes for what questions our weather Oracle should be
 E.g. plot the mean error on the y axis and the time distance on the x axis
 
 
-
-
 ### Application to more complex questions:
 *Use our query engine to investigate in something, e.g. comparison with health data, reality-check of weather sayings,...*
 * From our data, can we prove climate change and if yes, how much in which location?
 * Summarizing and weighting the prediction quality for one day and one provider: Are there patterns? (e.g. weekend?)
 * Find more or less funny correlations (health data, unemployment data, ice cream sales, ...)
-
+* What does it mean that it will rain X%? Decrypting this based on the actual outcomes.
 
 
 ### Names:
