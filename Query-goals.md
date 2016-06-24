@@ -7,7 +7,7 @@ Please add your ideas and wishes for what questions our weather Oracle should be
  * Define a parameter and a date and see a heatmap of Germany with the values of this parameter visualized (i.e. historical)
  * Prediction data: given a parameter, a data source(website), and a date in the future, visualize this over Germany --> daily, will use the nearest possible forecast
  * Hourly: given a location, and a data source, show the predicted weather forecast for the available future (graphs with values parameter over time
-
+ * Visualize two parameters with one being the function of the other. This can include temperature dependent on date, but also rain dependent on teperature etc. The second parameter (date in the first case, temperature in the second) can be bounded appropriately.
 ### PDF Reports:
 *Bundles of queries, only few open parameters that can take a while to process, output will be in a PDF file*
 * Show the evolution of the monthly/yearly mean for one weather station for a time interval as big as possible, is there a statistically relevant increase?
