@@ -21,6 +21,7 @@ E.g. plot the mean error on the y axis and the time distance on the x axis
 * Summarizing and weighting the prediction quality for one day and one provider: Are there patterns? (e.g. weekend?)
 * Find more or less funny correlations (health data, unemployment data, ice cream sales, ...)
 * What does it mean that it will rain X%? Decrypting this based on the actual outcomes.
+* Given that it rained for x days, how likely is it that it rains the following y days? We can plot the graph of tis function for x, y in (0,4) or so as a 3d surface ;).
 
 
 ### Names:
