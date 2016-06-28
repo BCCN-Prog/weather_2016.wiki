@@ -30,3 +30,5 @@ E.g. plot the mean error on the y axis and the time distance on the x axis
 ### Names:
 
 Oracle
+[Greek gods of weather](http://www.theoi.com/greek-mythology/sky-gods.html)
+[Weather gods (wikipedia)](https://en.wikipedia.org/wiki/Weather_god)
