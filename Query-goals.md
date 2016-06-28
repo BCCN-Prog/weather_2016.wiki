@@ -9,6 +9,7 @@ Please add your ideas and wishes for what questions our weather Oracle should be
  * Hourly: given a location, and a data source, show the predicted weather forecast for the available future (graphs with values parameter over time
 * Hourly/daily map: given a data source (or taking mean of the sources) and a time interval, show one parameter on a map of Germany as an animation of hourly/daily maps. 
  * Visualize two parameters with one being the function of the other. This can include temperature dependent on date, but also rain dependent on teperature etc. The second parameter (date in the first case, temperature in the second) can be bounded appropriately.
+ * See whether there is a weekend bias
 
 ### PDF Reports:
 *Bundles of queries, only few open parameters that can take a while to process, output will be in a PDF file*
